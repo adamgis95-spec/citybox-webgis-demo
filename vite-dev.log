@@ -1,0 +1,33 @@
+
+> citybox-webgis-demo@0.1.0 dev
+> vite --host 0.0.0.0 --port 5173
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v7.3.3[39m  [2mready in [0m[1m329[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.9.35.192:[1m5174[22m/[39m
+[2m15:11:41[22m [36m[1m[vite][22m[39m changed tsconfig file detected: G:/Alarms/我的APP/baidumap/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2m15:11:49[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m15:11:49[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:26:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m15:26:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m15:28:34[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:28:34[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:28:41[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:28:41[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:28:54[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:28:54[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:28:57[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:28:57[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:30:54[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:30:55[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:44:42[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m15:44:42[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:51:46[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:51:46[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:52:05[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:52:06[22m [36m[1m[vite][22m[39m server restarted.
+[2m15:52:06[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m15:52:06[22m [36m[1m[vite][22m[39m server restarted.

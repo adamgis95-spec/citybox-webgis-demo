@@ -1,0 +1,5 @@
+node_modules
+dist
+.env
+citybox-api.log
+citybox-api.err.log
